@@ -1,6 +1,6 @@
 # Codeforces Round 197
 
-This repository contains my solutions to 3 problems solved during Codeforces Round 197.
+This repository contains my solutions to 4 problems solved during Codeforces Round 197.
 
 ## Problems Solved
 
@@ -9,6 +9,7 @@ This repository contains my solutions to 3 problems solved during Codeforces Rou
 | Problem A | A_Problem.cpp | C++ |
 | Problem B | B_Problem.cpp | C++ |
 | Problem C | C_Problem.cpp | C++ |
+| Problem D | D_Problem.cpp | C++ |
 
 ## Topics Practiced
 - Problem Solving
@@ -20,6 +21,6 @@ This repository contains my solutions to 3 problems solved during Codeforces Rou
 [Codeforces](https://codeforces.com/)
 
 ## Purpose
-Maintaining my competitive programming journey and improving my problem-solving skills through regular contests and practice.
+Documenting my competitive programming journey and improving my problem-solving skills through contests and regular practice.
 
-**Language:** C++ Round 197 (Div.2)
+**Language:** C++
